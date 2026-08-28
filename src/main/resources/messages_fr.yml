@@ -1,0 +1,8 @@
+prefix: "&8[&6SpawnArchitect&8] "
+no-permission: "&cVous avez besoin de &4spawnarchitect.admin"
+player-only: "&cSeuls les joueurs peuvent faire cela."
+template-not-found: "&cModèle &f{template} &cintrouvable!"
+building-complete: "&a✓ Spawn &f{template} &aconstruit &8({time}ms)"
+undo-success: "&a✓ Construction annulée"
+spawn-set: "&aSpawn défini à &f{world} {x}, {y}, {z}"
+spawn-teleported: "&aTéléporté au spawn!"

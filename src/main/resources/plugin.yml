@@ -1,0 +1,122 @@
+name: SpawnArchitect
+version: '1.0.0'
+main: com.spawnarchitect.SpawnArchitect
+api-version: '1.16'
+prefix: SpawnArchitect
+author: StealthDev
+description: Build 15+ spawn/hub/lobby designs instantly or animated. Kingdom, Modern, Medieval and more with undo, backups & per-template config.
+website: https://github.com/spawnarchitect
+softdepend: [PlaceholderAPI, WorldEdit, FastAsyncWorldEdit, WorldGuard]
+
+commands:
+  spawn:
+    description: Teleport to spawn [OP ONLY]
+    usage: /spawn
+    aliases: []
+    permission: spawnarchitect.admin
+    permission-message: §cOP only — SpawnArchitect is developers/OP only.
+  setspawn:
+    description: Set the spawn point [OP ONLY]
+    usage: /setspawn
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  setlobby:
+    description: Set lobby spawn [OP ONLY]
+    usage: /setlobby
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  sethub:
+    description: Set hub spawn [OP ONLY]
+    usage: /sethub
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  lobby:
+    description: Teleport to lobby [OP ONLY]
+    usage: /lobby
+    aliases: []
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  hub:
+    description: Teleport to hub [OP ONLY]
+    usage: /hub
+    aliases: []
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnhistory:
+    description: View build history GUI [OP ONLY]
+    usage: /spawnhistory
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnimport:
+    description: Bulk import schematics [OP ONLY]
+    usage: /spawnimport [list]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawns:
+    description: Open spawn templates GUI [OP ONLY]
+    usage: /spawns
+    aliases: [spawnarchitect, sa, spawnbuild]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnbuild:
+    description: Direct build command [OP ONLY]
+    usage: /spawnbuild <template> [animated] [clear|preserve|platform] [rotate:0|90|180|270]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnsave:
+    description: Save selection as schematic [OP ONLY]
+    usage: /spawnsave <name>
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnwand:
+    description: Get selector wand [OP ONLY]
+    usage: /spawnwand
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnpreview:
+    description: Toggle preview mode [OP ONLY]
+    usage: /spawnpreview <template> [rotate]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  jumppad:
+    description: Manage jump pads [OP ONLY]
+    usage: /jumppad <add|remove|list>
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  spawnportal:
+    description: Manage portals [OP ONLY]
+    usage: /spawnportal <add|remove|list> <warp/server>
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  woof:
+    description: Woof woof! Fun easter egg [OP ONLY]
+    usage: /woof [woof]
+    aliases: [bark, arf]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  fun:
+    description: Goofy fun 100 commands [OP ONLY]
+    usage: /fun <rainbow|disco|woof|launch|fireworks... 100 total>
+    aliases: [goofy, gag, lol]
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+  sadev:
+    description: Developer toolkit (24 commands) [OP ONLY]
+    usage: /sadev <gamemode|tps|chunk|entitycount|tilecount|lag|invsee|fly|vanish|nv|heal|top|near|worldinfo|setblock|fill|replace|count|center|saveworld|time|weather|gamerule>
+    permission: spawnarchitect.admin
+    permission-message: §cOP only
+    aliases: [sd, dev]
+
+permissions:
+  spawnarchitect.admin:
+    description: OP ONLY - all plugin access (100 templates, builds, fun, dev)
+    default: op
+  spawnarchitect.dev:
+    description: Legacy dev - now same as admin (OP only)
+    default: op
+  spawnarchitect.use:
+    description: OP ONLY - was public, now OP only per request
+    default: op
+  spawnarchitect.bypass:
+    description: Bypass spawn protection
+    default: op

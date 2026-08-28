@@ -1,0 +1,8 @@
+prefix: "&8[&6SpawnArchitect&8] "
+no-permission: "&cNecesitas &4spawnarchitect.admin &cpara usar esto."
+player-only: "&cSolo jugadores pueden usar esto."
+template-not-found: "&cPlantilla &f{template} &cno encontrada!"
+building-complete: "&a✓ Spawn &f{template} &aconstruido &8({time}ms)"
+undo-success: "&a✓ Construcción deshecha"
+spawn-set: "&aSpawn establecido en &f{world} {x}, {y}, {z}"
+spawn-teleported: "&a¡Teleportado al spawn!"

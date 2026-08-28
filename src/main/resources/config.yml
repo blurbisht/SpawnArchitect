@@ -1,0 +1,293 @@
+# SpawnArchitect - Main Config
+# Supports 1.16.5+ Paper - No dependencies required
+
+# General
+prefix: "&8[&6SpawnArchitect&8] "
+language: en # en, es, fr, de, custom
+debug: false
+
+# Database - YAML or MySQL
+storage:
+  type: YAML # YAML or MYSQL
+  mysql:
+    host: localhost
+    port: 3306
+    database: spawnarchitect
+    username: root
+    password: ""
+    useSSL: false
+
+# Spawn system
+spawn:
+  teleport-on-join: true
+  teleport-on-respawn: true
+  teleport-on-void: true
+  void-threshold: -5
+  cooldown: 3 # seconds
+  sound: ENTITY_ENDERMAN_TELEPORT
+  particle: PORTAL
+  safe-spawn: true # anti-suffocation, finds highest safe block, no lava/cactus
+
+# Building — 2GB RAM / 100% CPU friendly - NOW ANIMATED BY DEFAULT (not all at once)
+building:
+  default-mode: ANIMATED # ANIMATED layer-by-layer (2GB safe) vs INSTANT
+  animated-speed: 2 # ticks between layers (lower = faster)
+  blocks-per-tick: 1000 # 2GB: 1000, 4GB+: 5000 (auto-throttled)
+  confirm-gui: true
+  backup-enabled: true
+  max-backup-size: 150 # 2GB: 150, was 200 — caps Gigantic to 150 to stay <2GB
+  clear-confirmation: true
+  fawe-async: true # use FAWE async if available
+  low-ram: true # 2GB mode: auto-shrink Gigantic 300->150, Massive 180->110, hollow walls only (saves 80% RAM/CPU)
+  max-blocks-per-build: 250000 # hard cap - abort if >250k to protect 2GB
+  cpu-throttle: true # spread builds over ticks, never freeze main thread
+
+# Jump Pads
+jumppad:
+  power: 1.2 # forward velocity
+  height: 1.0 # vertical velocity
+
+# Portals need no config - use /spawnportal
+
+# Preview
+preview:
+  ghost-material: GLASS # fake block for preview
+  particle: true
+
+# Schematics
+schematics:
+  folder: schematics
+  max-size: 500000 # max blocks per schematic
+
+# World handling
+worlds:
+  mode: ALL # ALL, SINGLE, PER_WORLD
+  # If PER_WORLD, each world has its own template history
+  default-world: world
+
+# GUI
+gui:
+  title: "&6&lSpawn Templates &8(&7100&8)"
+  rows: 6 # 6 rows = 54 slots (30 templates + controls)
+
+# Messages are in messages_en.yml etc.
+
+# Per-template overrides (everything configurable)
+templates:
+  kingdom:
+    enabled: true
+    display-name: "&6&lKingdom Hub"
+    size: 120
+    height: 12
+    terrain: CLEAR # CLEAR, PRESERVE, PLATFORM
+    permission: spawnarchitect.template.kingdom
+  modern:
+    enabled: true
+    display-name: "&f&lModern Spawn"
+    size: 100
+    height: 8
+    terrain: CLEAR
+  medieval:
+    enabled: true
+    size: 130
+    height: 14
+  fantasy:
+    enabled: true
+    size: 140
+    height: 18
+  futuristic:
+    enabled: true
+    size: 110
+    height: 12
+  nature:
+    enabled: true
+    size: 120
+    height: 10
+  desert:
+    enabled: true
+    size: 100
+    height: 9
+  winter:
+    enabled: true
+    size: 110
+    height: 10
+  samurai:
+    enabled: true
+    display-name: "&c&lSamurai / Japanese"
+    size: 125
+    height: 15
+  steampunk:
+    enabled: true
+    size: 115
+    height: 13
+  underwater:
+    enabled: true
+    size: 90
+    height: 16
+  void:
+    enabled: true
+    display-name: "&8&lVoid Spawn"
+    size: 70
+    height: 0
+    terrain: PLATFORM
+  sky:
+    enabled: true
+    display-name: "&b&lSky Hub"
+    size: 95
+    height: 20
+  aztec:
+    enabled: true
+    display-name: "&2&lAztec Temple"
+    size: 120
+    height: 16
+  minimalist:
+    enabled: true
+    display-name: "&7&lMinimalist"
+    size: 60
+    height: 6
+  # --- 15 new templates (30 total) ---
+  pirate:
+    enabled: true
+    display-name: "&6&lPirate Cove"
+    size: 125
+    height: 12
+  candy:
+    enabled: true
+    display-name: "&d&lCandy Land"
+    size: 110
+    height: 10
+  cyber:
+    enabled: true
+    display-name: "&b&lCyber City"
+    size: 115
+    height: 12
+  farm:
+    enabled: true
+    display-name: "&a&lFarm Village"
+    size: 130
+    height: 10
+  airport:
+    enabled: true
+    display-name: "&f&lAirport Hub"
+    size: 140
+    height: 8
+  prison:
+    enabled: true
+    display-name: "&8&lPrison Yard"
+    size: 135
+    height: 12
+  space:
+    enabled: true
+    display-name: "&0&lSpace Station"
+    size: 120
+    height: 14
+  jungle:
+    enabled: true
+    size: 125
+    height: 12
+  western:
+    enabled: true
+    display-name: "&6&lWestern Town"
+    size: 120
+    height: 10
+  halloween:
+    enabled: true
+    display-name: "&6&lHalloween Town"
+    size: 115
+    height: 10
+  volcano:
+    enabled: true
+    display-name: "&c&lVolcano Lair"
+    size: 130
+    height: 14
+  sakura:
+    enabled: true
+    display-name: "&d&lSakura Garden"
+    size: 120
+    height: 12
+  mushroom:
+    enabled: true
+    display-name: "&c&lMushroom Isle"
+    size: 110
+    height: 10
+  icecastle:
+    enabled: true
+    display-name: "&b&lIce Castle"
+    size: 135
+    height: 14
+  harbor:
+    enabled: true
+    display-name: "&9&lHarbor Port"
+    size: 130
+    height: 10
+  # --- 70 more for 100 total (Low/Massive/Gigantic) ---
+  low_village: { enabled: true, size: 60, height: 6 }
+  low_desert: { enabled: true, size: 55, height: 6 }
+  low_snow: { enabled: true, size: 50, height: 6 }
+  low_sky: { enabled: true, size: 65, height: 6 }
+  low_forest: { enabled: true, size: 60, height: 6 }
+  low_beach: { enabled: true, size: 55, height: 6 }
+  low_swamp: { enabled: true, size: 60, height: 6 }
+  low_mountain: { enabled: true, size: 65, height: 6 }
+  low_cave: { enabled: true, size: 50, height: 6 }
+  low_garden: { enabled: true, size: 60, height: 6 }
+  low_harbor: { enabled: true, size: 65, height: 6 }
+  low_castle: { enabled: true, size: 70, height: 8 }
+  low_modern: { enabled: true, size: 60, height: 6 }
+  low_japanese: { enabled: true, size: 65, height: 6 }
+  low_farm: { enabled: true, size: 60, height: 6 }
+  low_nether: { enabled: true, size: 55, height: 6 }
+  low_end: { enabled: true, size: 60, height: 6 }
+  low_candy: { enabled: true, size: 60, height: 6 }
+  low_prison: { enabled: true, size: 65, height: 6 }
+  low_space: { enabled: true, size: 60, height: 6 }
+  massive_kingdom: { enabled: true, size: 180, height: 16 }
+  massive_modern: { enabled: true, size: 170, height: 14 }
+  massive_medieval: { enabled: true, size: 190, height: 16 }
+  massive_fantasy: { enabled: true, size: 200, height: 18 }
+  massive_futuristic: { enabled: true, size: 185, height: 16 }
+  massive_nature: { enabled: true, size: 175, height: 14 }
+  massive_desert_city: { enabled: true, size: 180, height: 16 }
+  massive_winter_city: { enabled: true, size: 170, height: 14 }
+  massive_samurai_city: { enabled: true, size: 190, height: 16 }
+  massive_steampunk_city: { enabled: true, size: 180, height: 16 }
+  massive_underwater_city: { enabled: true, size: 165, height: 14 }
+  massive_void_fortress: { enabled: true, size: 170, height: 14 }
+  massive_sky_palace: { enabled: true, size: 175, height: 14 }
+  massive_aztec_empire: { enabled: true, size: 185, height: 16 }
+  massive_pirate_empire: { enabled: true, size: 180, height: 16 }
+  massive_candy_empire: { enabled: true, size: 170, height: 14 }
+  massive_cyber_empire: { enabled: true, size: 175, height: 14 }
+  massive_farm_empire: { enabled: true, size: 180, height: 16 }
+  massive_airport_city: { enabled: true, size: 190, height: 16 }
+  massive_prison_complex: { enabled: true, size: 185, height: 16 }
+  massive_space_port: { enabled: true, size: 180, height: 16 }
+  massive_jungle_empire: { enabled: true, size: 175, height: 14 }
+  massive_western_frontier: { enabled: true, size: 170, height: 14 }
+  massive_halloween_realm: { enabled: true, size: 165, height: 14 }
+  massive_volcano_dominion: { enabled: true, size: 185, height: 16 }
+  gigantic_kingdom: { enabled: true, size: 300, height: 20 }
+  gigantic_modern: { enabled: true, size: 280, height: 20 }
+  gigantic_fantasy: { enabled: true, size: 300, height: 20 }
+  gigantic_nature: { enabled: true, size: 290, height: 20 }
+  gigantic_cyber: { enabled: true, size: 295, height: 20 }
+  gigantic_space: { enabled: true, size: 300, height: 20 }
+  gigantic_ocean: { enabled: true, size: 285, height: 20 }
+  gigantic_desert: { enabled: true, size: 290, height: 20 }
+  gigantic_ice_world: { enabled: true, size: 280, height: 20 }
+  gigantic_volcano_world: { enabled: true, size: 295, height: 20 }
+  gigantic_jungle_world: { enabled: true, size: 285, height: 20 }
+  gigantic_city: { enabled: true, size: 300, height: 20 }
+  gigantic_harbor_world: { enabled: true, size: 290, height: 20 }
+  gigantic_sky_world: { enabled: true, size: 280, height: 20 }
+  gigantic_nether_world: { enabled: true, size: 285, height: 20 }
+  gigantic_end_world: { enabled: true, size: 290, height: 20 }
+  gigantic_candy_world: { enabled: true, size: 280, height: 20 }
+  gigantic_steampunk_world: { enabled: true, size: 295, height: 20 }
+  gigantic_pirate_world: { enabled: true, size: 285, height: 20 }
+  gigantic_farm_world: { enabled: true, size: 290, height: 20 }
+  gigantic_airport_world: { enabled: true, size: 300, height: 20 }
+  gigantic_prison_world: { enabled: true, size: 295, height: 20 }
+  gigantic_western_world: { enabled: true, size: 285, height: 20 }
+  gigantic_sakura_world: { enabled: true, size: 280, height: 20 }
+  gigantic_mushroom_world: { enabled: true, size: 290, height: 20 }
