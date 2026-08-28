@@ -11,17 +11,17 @@
 ### 📦 Installation
 1. Download `SpawnArchitect.jar` (392KB) from `target/` or Releases
 2. Drop into `plugins/`
-3. Restart — `/spawns` → paginated GUI (6 rows, 3 pages for 100)
+3. Restart - `/spawns` → paginated GUI (6 rows, 3 pages for 100)
 
 ### 🎮 Commands (All OP Only)
-- `/spawns` — GUI 100
-- `/spawnbuild <id> [instant|animated] [clear|preserve|platform] [rotate:90] [mirrorX]` — e.g. `kingdom`, `gigantic_kingdom`
-- `/spawn` `/lobby` `/hub` — teleport (safe), `/setspawn` `/setlobby` `/sethub`
+- `/spawns` - GUI 100
+- `/spawnbuild <id> [instant|animated] [clear|preserve|platform] [rotate:90] [mirrorX]` - e.g. `kingdom`, `gigantic_kingdom`
+- `/spawn` `/lobby` `/hub` - teleport (safe), `/setspawn` `/setlobby` `/sethub`
 - `/spawn undo` / `/spawnhistory` / `/spawnimport`
 - `/spawnwand` `/spawnsave <name>` `/spawnsave paste <name>` `/spawnpreview`
 - `/jumppad` `/spawnportal` `/woof` `/fun <rainbow|woof|launch... 100>` `/sadev help`
 
-### 🧰 Sadev Toolkit (33) — `/sadev help` 1-5
+### 🧰 Sadev Toolkit (33) - `/sadev help` 1-5
 `gamemode, tps, chunk, entitycount, tilecount, lag, invsee, fly, vanish, nightvision, heal, top, near, worldinfo, setblock, fill, replace, count, center, saveworld, time, weather, gamerule, profile, version, events, perm, log, validate, stick, snapshot, papi`
 
 Day 3: `profile`, `versionguard`, `events`, `perm`, `log`, `validate`, `stick`, `snapshot`, `papi` added + `VersionGuard`/`EventInspector`/`DevStick`
