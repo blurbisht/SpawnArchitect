@@ -1,11 +1,11 @@
-**Minecraft 1.16.5+ Paper | 100 Templates | OP Only | StealthDev**
+**Minecraft 1.16.5+ Paper | 100+ Templates | StealthDev**
 
 > Full hub core, ab 100 spawns + 100 goofy fun + dev toolkit.
 
 ### ✨ What's New?
-- **100 templates** — 15 original + 15 (Pirate→Harbor) + 70 Low(20)/Massive(25)/Gigantic(25)
-- **All animated layer-by-layer** (not instant) — 2GB RAM friendly, `1000 blocks/tick`, hollow walls
-- **OP Only** — whole plugin `spawnarchitect.admin` (OP)
+- **100 templates** - 15 original + 15 (Pirate→Harbor) + 70 Low(20)/Massive(25)/Gigantic(25)
+- **All animated layer-by-layer** (not instant) - 2GB RAM friendly, `1000 blocks/tick`, hollow walls
+- **OP Only** - whole plugin `spawnarchitect.admin` (OP)
 - **New:** `/fun` (100 goofy), `/woof`, `/sadev` (33 dev tools), `/spawnhistory`, `/spawnimport`, safe spawn, low-ram mode
 
 ### 📦 Installation
