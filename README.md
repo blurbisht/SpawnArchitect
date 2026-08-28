@@ -1,10 +1,8 @@
-# SpawnArchitect — Day 3 🏗️
-
 **Minecraft 1.16.5+ Paper | 100 Templates | OP Only | StealthDev**
 
-> Day 3 — agar bana hi diya hai toh acche se use bhi kar sakte hain. Full hub core, ab 100 spawns + 100 goofy fun + dev toolkit.
+> Full hub core, ab 100 spawns + 100 goofy fun + dev toolkit.
 
-### ✨ What's New (Day 3)
+### ✨ What's New?
 - **100 templates** — 15 original + 15 (Pirate→Harbor) + 70 Low(20)/Massive(25)/Gigantic(25)
 - **All animated layer-by-layer** (not instant) — 2GB RAM friendly, `1000 blocks/tick`, hollow walls
 - **OP Only** — whole plugin `spawnarchitect.admin` (OP)
@@ -35,7 +33,7 @@ Low 20 (50-70): low_village...low_space | Original 30: kingdom...harbor | Massiv
 `building.low-ram:true` shrinks Gigantic 300→150, `max-blocks-per-build:250k`, `blocks-per-tick:1000`, `safe-spawn:true`
 
 ### 👨‍💻 Author
-**StealthDev** — Day 3 Build
+**StealthDev** AKA BlurBisht
 
 ### 📜 License
-MIT — use acche se!
+MIT
